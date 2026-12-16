@@ -23,6 +23,12 @@ Quanvolution applies a circuit to local image patches and uses measurements as f
 
 ![Illustrative architecture paths for the two hybrid experiments](hybrid-designs.png)
 
+### Follow one patch through quanvolution
+
+![An illustrative 2 by 2 image patch encoded on four wires and measured into four output channels](quanvolution-patch.png)
+
+The [notebook's QuanvolutionalLayer](notebook.ipynb) flattens a two-by-two patch, uses its four values times π as initial Y-rotation angles, then applies parameterized and entangling gates. The four Pauli-Z expectation values populate the four output channels at that patch's position. With one 28 × 28 image, no padding, a kernel of 2 and stride of 4, each output dimension is ⌊(28 − 2) / 4⌋ + 1 = 7. The diagram uses invented patch values and labels the four channels by index. The circuit outputs depend on its parameters.
+
 ## Results and examples
 
 Read performance with the corresponding dataset, architecture and train/test split. The archived report describes the reference design, recorded comparisons and implementation differences.
