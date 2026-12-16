@@ -41,7 +41,7 @@ Archived visual comparison of classical and hybrid classification results · arc
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
-Python, PyTorch, torchvision, PennyLane and MedMNIST. See the project report for the paper and distinguish the course implementation from the supplementary reference notebooks.
+Python, PyTorch, torchvision, PennyLane and MedMNIST. The [source paper](../README.md#primary-references) describes the two architectures. The [course report](report.pdf) documents the implementation choices and comparisons.
 
 ## Data access
 

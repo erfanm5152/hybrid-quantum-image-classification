@@ -14,6 +14,10 @@ Each submission page explains the problem, implementation, data, execution path 
 
 ![How a two-by-two image patch becomes four quanvolution measurements](experiment/quanvolution-patch.png)
 
+## Primary references
+
+- Arsenii Senokosov, Alexandr Sedykh, Asel Sagingalieva, Basil Kyriacou, and Alexey Melnikov (2024). The course project reimplements the HQNN-Parallel and HQNN-Quanv architectures described in this paper and compares them with their classical CNN counterparts. [*Quantum machine learning for image classification*, Machine Learning: Science and Technology 5, 015040](https://doi.org/10.1088/2632-2153/ad2aef).
+
 ## Dataset links
 
 - [Experiment data and access notes](experiment/README.md#data-access)
