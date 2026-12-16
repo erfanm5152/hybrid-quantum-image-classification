@@ -17,6 +17,12 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Quanvolution applies a circuit to local image patches and uses measurements as features. The parallel architecture combines a quantum branch with classical convolutional features. Compare each variant with its corresponding CNN run on the same split, preprocessing and training budget. A change in accuracy across different transfer datasets measures a different task from the within-dataset architecture comparison.
+
+![Illustrative architecture paths for the two hybrid experiments](hybrid-designs.png)
+
 ## Results and examples
 
 Read performance with the corresponding dataset, architecture and train/test split. The archived report describes the reference design, recorded comparisons and implementation differences.
@@ -30,6 +36,10 @@ Archived visual comparison of classical and hybrid classification results · arc
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 Python, PyTorch, torchvision, PennyLane and MedMNIST. See the project report for the paper and distinguish the course implementation from the supplementary reference notebooks.
+
+## Data access
+
+The main classification experiments use [MNIST](https://www.tensorflow.org/datasets/catalog/mnist). The transfer runs include [CIFAR-10](https://cave.cs.toronto.edu/kriz/cifar.html) and [PathMNIST from MedMNIST](https://medmnist.com/). Use the exact preprocessing and subset recorded in each notebook section.
 
 ## Submitted artifacts
 
