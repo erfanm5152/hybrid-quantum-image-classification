@@ -16,7 +16,9 @@ Each submission page explains the problem, implementation, data, execution path 
 
 ## Primary references
 
-- Arsenii Senokosov, Alexandr Sedykh, Asel Sagingalieva, Basil Kyriacou, and Alexey Melnikov (2024). The course project reimplements the HQNN-Parallel and HQNN-Quanv architectures described in this paper and compares them with their classical CNN counterparts. [*Quantum machine learning for image classification*, Machine Learning: Science and Technology 5, 015040](https://doi.org/10.1088/2632-2153/ad2aef).
+The course project reimplements the HQNN-Parallel and HQNN-Quanv architectures from [1] and compares them with their classical CNN counterparts.
+
+[1] A. Senokosov, A. Sedykh, A. Sagingalieva, B. Kyriacou, and A. Melnikov, “Quantum machine learning for image classification,” *Mach. Learn.: Sci. Technol.*, vol. 5, no. 1, Mar. 2024, Art. no. 015040, doi: [10.1088/2632-2153/ad2aef](https://doi.org/10.1088/2632-2153/ad2aef).
 
 ## Dataset links
 
